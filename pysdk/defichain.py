@@ -385,7 +385,7 @@ class World:
 
 
 class LLM:
-    """Minimal OpenAI-compatible chat client (DeepSeek, Qwen/DashScope, the course router,
+    """Minimal OpenAI-compatible chat client (DeepSeek, Qwen/DashScope, a custom endpoint,
     a local Ollama or vLLM, or cmd/mockllm). Configure with LLM_BASE_URL, LLM_MODEL and
     LLM_API_KEY (or LLM_API_KEY_FILE). The key is never printed.
 
